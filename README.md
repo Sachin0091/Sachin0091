@@ -42,6 +42,41 @@ Small command-line tools, each written to practise one concept.
 
 [![TryHackMe badge for sachin01](https://tryhackme-badges.s3.amazonaws.com/sachin01.png)](https://tryhackme.com/p/sachin01)
 
+<table>
+  <tr>
+    <td align="center" width="110"><img src="badges/tryhackme/soc-apprentice.png" width="72" alt="SOC Apprentice badge"><br><sub>SOC Apprentice</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/first-step-into-soc.png" width="72" alt="First Step into SOC badge"><br><sub>First Step into SOC</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/defensive-toolsmith.png" width="72" alt="Defensive Toolsmith badge"><br><sub>Defensive Toolsmith</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/true-positive-rate.png" width="72" alt="100% true positive rate badge"><br><sub>100% true positive rate</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/logging-legend.png" width="72" alt="Logging Legend badge"><br><sub>Logging Legend</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/wireshark.png" width="72" alt="Wireshark badge"><br><sub>Wireshark</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="110"><img src="badges/tryhackme/intro-to-security-engineering.png" width="72" alt="Introduction to Security Engineering badge"><br><sub>Introduction to Security Engineering</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/pentesting-principles.png" width="72" alt="Pentesting Principles badge"><br><sub>Pentesting Principles</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/owasp-top-10.png" width="72" alt="OWASP Top 10 badge"><br><sub>OWASP Top 10</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/hash-cracker.png" width="72" alt="Hash Cracker badge"><br><sub>Hash Cracker</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/first-alert-closed.png" width="72" alt="First alert closed badge"><br><sub>First alert closed</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/first-scenario.png" width="72" alt="First scenario completed badge"><br><sub>First scenario completed</sub></td>
+  </tr>
+</table>
+
+<details>
+<summary>More TryHackMe badges</summary>
+
+<table>
+  <tr>
+    <td align="center" width="110"><img src="badges/tryhackme/mr-robot.png" width="72" alt="Mr. Robot badge"><br><sub>Mr. Robot</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/skilled-navigator.png" width="72" alt="Skilled Navigator badge"><br><sub>Skilled Navigator</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/advent-of-cyber-2024.png" width="72" alt="Advent of Cyber 2024 badge"><br><sub>Advent of Cyber 2024</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/return-of-the-yeti.png" width="72" alt="The Return of the Yeti badge"><br><sub>The Return of the Yeti</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/snow-off.png" width="72" alt="SNOW/OFF badge"><br><sub>SNOW/OFF</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/3-day-streak.png" width="72" alt="3 Day Streak badge"><br><sub>3 Day Streak</sub></td>
+  </tr>
+</table>
+
+</details>
+
 ## Certifications
 
 - Fortinet Certified Fundamentals Cybersecurity (2025)
