@@ -38,6 +38,10 @@ Small command-line tools, each written to practise one concept.
 - **Tools:** Wireshark, Nmap, Metasploit, Kali Linux
 - **Programming:** Python, Bash, JavaScript
 
+## TryHackMe
+
+[![TryHackMe badge for sachin01](https://tryhackme-badges.s3.amazonaws.com/sachin01.png)](https://tryhackme.com/p/sachin01)
+
 ## Certifications
 
 - Fortinet Certified Fundamentals Cybersecurity (2025)
