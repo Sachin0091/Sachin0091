@@ -17,6 +17,10 @@ I'm a final-year BScIT student with SOC experience in SIEM monitoring, alert tri
 |---|---|---|
 | [mac-siem](https://github.com/Sachin0091/mac-siem) | Local SIEM-style dashboard for macOS: shows which apps talk to which IPs and countries, with custom detection rules and alerts | Python, SQLite, D3 |
 | [osint-digital-footprint-tracker](https://github.com/Sachin0091/osint-digital-footprint-tracker) | Username, email, phone and image OSINT with a correlation graph and scan history | Python, FastAPI |
+| [ios-forensic-lab](https://github.com/Sachin0091/ios-forensic-lab) | Local workbench for iPhone backup forensics and spyware checks, with timelines, hashing and chain of custody | Python, Flask, MVT |
+| [android-cyber-lab](https://github.com/Sachin0091/android-cyber-lab) | Consent-based Android security lab with a SOC dashboard and synthetic attack simulations | Kotlin, FastAPI, React |
+| [leakwatch](https://github.com/Sachin0091/leakwatch) | Watches breach feeds and ransomware leak listings and alerts when an organisation appears | Python |
+| [ad-siem-lab](https://github.com/Sachin0091/ad-siem-lab) | Active Directory, Group Policy and Wazuh SIEM home lab for an Apple silicon Mac | Bash, PowerShell, Wazuh |
 | [phishing-website-detector](https://github.com/Sachin0091/phishing-website-detector) | Scans a page for credential-harvesting forms, brand impersonation and hidden iframes | Python |
 
 ## Security fundamentals
