@@ -59,6 +59,14 @@ Small command-line tools, each written to practise one concept.
     <td align="center" width="110"><img src="badges/tryhackme/first-alert-closed.png" width="72" alt="First alert closed badge"><br><sub>First alert closed</sub></td>
     <td align="center" width="110"><img src="badges/tryhackme/first-scenario.png" width="72" alt="First scenario completed badge"><br><sub>First scenario completed</sub></td>
   </tr>
+  <tr>
+    <td align="center" width="110"><img src="badges/tryhackme/networking-nerd.png" width="72" alt="Networking Nerd badge"><br><sub>Networking Nerd</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/world-wide-web.png" width="72" alt="World Wide Web badge"><br><sub>World Wide Web</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/webbed.png" width="72" alt="Webbed badge"><br><sub>Webbed</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/cat-linux.png" width="72" alt="cat linux.txt badge"><br><sub>cat linux.txt</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/mr-robot.png" width="72" alt="Mr. Robot badge"><br><sub>Mr. Robot</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/skilled-navigator.png" width="72" alt="Skilled Navigator badge"><br><sub>Skilled Navigator</sub></td>
+  </tr>
 </table>
 
 <details>
@@ -66,11 +74,10 @@ Small command-line tools, each written to practise one concept.
 
 <table>
   <tr>
-    <td align="center" width="110"><img src="badges/tryhackme/mr-robot.png" width="72" alt="Mr. Robot badge"><br><sub>Mr. Robot</sub></td>
-    <td align="center" width="110"><img src="badges/tryhackme/skilled-navigator.png" width="72" alt="Skilled Navigator badge"><br><sub>Skilled Navigator</sub></td>
     <td align="center" width="110"><img src="badges/tryhackme/advent-of-cyber-2024.png" width="72" alt="Advent of Cyber 2024 badge"><br><sub>Advent of Cyber 2024</sub></td>
     <td align="center" width="110"><img src="badges/tryhackme/return-of-the-yeti.png" width="72" alt="The Return of the Yeti badge"><br><sub>The Return of the Yeti</sub></td>
     <td align="center" width="110"><img src="badges/tryhackme/snow-off.png" width="72" alt="SNOW/OFF badge"><br><sub>SNOW/OFF</sub></td>
+    <td align="center" width="110"><img src="badges/tryhackme/7-day-streak.png" width="72" alt="7 Day Streak badge"><br><sub>7 Day Streak</sub></td>
     <td align="center" width="110"><img src="badges/tryhackme/3-day-streak.png" width="72" alt="3 Day Streak badge"><br><sub>3 Day Streak</sub></td>
   </tr>
 </table>
