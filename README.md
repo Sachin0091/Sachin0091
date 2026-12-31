@@ -6,6 +6,11 @@ I'm a final-year BScIT student with SOC experience in SIEM monitoring, alert tri
 
 [Portfolio](https://sachin01.com.np) · [LinkedIn](https://www.linkedin.com/in/sachingautam01) · [TryHackMe](https://tryhackme.com/p/sachin01)
 
+## Currently working on
+
+- **[Mobile DF Automation](https://github.com/nickmaharjan/FYP)** (final-year team project): a local tool for analysing Android evidence with verified copies, timelines and reports. My work includes the evaluation fixtures, the test plan and reporting evidence that could not be analysed.
+- **[mac-siem](https://github.com/Sachin0091/mac-siem)** and **[osint-digital-footprint-tracker](https://github.com/Sachin0091/osint-digital-footprint-tracker)**: ongoing fixes and new features.
+
 ## Featured projects
 
 | Project | What it does | Built with |
